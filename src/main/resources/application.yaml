@@ -18,3 +18,9 @@ spring:
     properties:
       hibernate:
         format_sql: true
+server:
+  # Render port configuration
+  port: ${PORT:10000}
+
+  # Bind to all network interfaces
+  address: 0.0.0.0
